@@ -13,7 +13,7 @@
     "@heroicons/vue": "^2.0.17",
     "core-js": "^3.8.3",
     "jquery": "^3.6.4",
-    "vue": "^3.2.13"
+    "vue": "^3.5.47"
   },
   "devDependencies": {
     "@babel/core": "^7.12.16",
